@@ -1,6 +1,6 @@
 import { GlobalOutlined } from '@ant-design/icons';
 import { Link, useLocation } from 'react-router-dom';
-import { APP_URL, hasPage, pageForPath } from '../siteMeta';
+import { APP_URL, hasPage, legalPath, pageForPath } from '../siteMeta';
 import { useComingSoon } from './ComingSoon';
 import {
   COPY,
@@ -50,6 +50,8 @@ export default function SiteFooter() {
               {copy.footer.openApp}
             </a>
             <a href={`${APP_URL}/users/help`}>{copy.footer.help}</a>
+            <Link to={legalPath('privacy', locale)}>{copy.footer.privacy}</Link>
+            <Link to={legalPath('terms', locale)}>{copy.footer.terms}</Link>
           </nav>
           {comingSoon.modal}
         </div>

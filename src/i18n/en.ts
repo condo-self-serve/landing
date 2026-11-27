@@ -1,7 +1,10 @@
 import type { Copy } from './types';
+import legal from './legal.en';
 
 const en: Copy = {
   langName: 'English',
+
+  legal,
 
   meta: {
     home: {
@@ -28,6 +31,15 @@ const en: Copy = {
       title: 'Condoclar for management companies: every building, one board',
       description:
         'Condoclar gives management companies one place to run every condominium they manage. Book a demo and we will show you how it would work for your buildings.',
+    },
+    privacy: {
+      title: 'Privacy policy | Condoclar',
+      description:
+        'What personal data Condoclar handles, why, the companies that process it for us and the rights you have.',
+    },
+    terms: {
+      title: 'Terms and conditions | Condoclar',
+      description: 'The terms that govern the use of Condoclar by condominiums, management companies and their members.',
     },
     notFound: {
       title: 'Page not found | Condoclar',
@@ -62,6 +74,8 @@ const en: Copy = {
     manifesto: 'Manifesto',
     openApp: 'Open the app',
     help: 'Help',
+    privacy: 'Privacy',
+    terms: 'Terms',
     legal:
       'Built with care for the people who share a roof. Available in English, Português, Español, Français, Italiano and Deutsch.',
   },

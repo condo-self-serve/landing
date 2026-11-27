@@ -119,6 +119,9 @@ function renderPage(page) {
 
 for (const page of PAGES) {
   const out = renderPage(page);
+  if (out.includes('[TO CONFIRM')) {
+    console.warn(`WARNING      ${page.path} still has [TO CONFIRM: ...] placeholders (src/i18n/legal.en.ts)`);
+  }
   if (page.key === 'notFound') {
     // GitHub Pages serves /404.html for any unknown URL.
     writeFileSync(path.join(dist, '404.html'), out);

@@ -11,6 +11,7 @@ import CompanyPage from './pages/CompanyPage';
 import FeaturesPage from './pages/FeaturesPage';
 import NeighboursPage from './pages/NeighboursPage';
 import ManifestoPage from './pages/ManifestoPage';
+import LegalPage from './pages/LegalPage';
 import NotFoundPage from './pages/NotFoundPage';
 // Brand fonts, self-hosted (no Google Fonts requests), then the site's styles.
 import '@fontsource/plus-jakarta-sans/600.css';
@@ -58,6 +59,8 @@ export default function App() {
               <Route path="features" element={<FeaturesPage />} />
               <Route path="neighbours" element={<NeighboursPage />} />
               <Route path="manifesto" element={<ManifestoPage />} />
+              {COPY[code].legal && <Route path="privacy" element={<LegalPage doc="privacy" />} />}
+              {COPY[code].legal && <Route path="terms" element={<LegalPage doc="terms" />} />}
             </Route>
           ))}
           <Route path="*" element={<NotFoundPage />} />

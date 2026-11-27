@@ -56,6 +56,8 @@ const fr: Copy = {
     manifesto: 'Manifeste',
     openApp: 'Ouvrir l’application',
     help: 'Aide',
+    privacy: 'Confidentialité',
+    terms: 'Conditions',
     legal:
       'Conçu avec soin pour ceux qui partagent un toit. Disponible en English, Português, Español, Français, Italiano et Deutsch.',
   },

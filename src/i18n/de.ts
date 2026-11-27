@@ -56,6 +56,8 @@ const de: Copy = {
     manifesto: 'Manifest',
     openApp: 'App öffnen',
     help: 'Hilfe',
+    privacy: 'Datenschutz',
+    terms: 'AGB',
     legal:
       'Mit Sorgfalt gebaut für alle, die sich ein Dach teilen. Verfügbar in English, Português, Español, Français, Italiano und Deutsch.',
   },

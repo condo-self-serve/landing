@@ -68,6 +68,26 @@ export interface CompanyCopy {
   };
 }
 
+/** A paragraph, or a bullet list when given as an array. */
+export type LegalBlock = string | string[];
+
+export interface LegalDoc {
+  title: string;
+  updated: string;
+  intro: string;
+  /** processors: the sub-processor table is rendered after the section's body. */
+  sections: { heading: string; body: LegalBlock[]; processors?: boolean }[];
+}
+
+/** Privacy policy and terms. Optional: a locale without it links to the English pages. */
+export interface LegalCopy {
+  updatedLabel: string;
+  processorColumns: { name: string; purpose: string; data: string; location: string };
+  processors: { name: string; purpose: string; data: string; location: string }[];
+  privacy: LegalDoc;
+  terms: LegalDoc;
+}
+
 export interface Copy {
   /** The language's own name for itself — shown in the switcher. */
   langName: string;
@@ -79,6 +99,8 @@ export interface Copy {
     manifesto: PageMetaCopy;
     notFound: PageMetaCopy;
     company?: PageMetaCopy;
+    privacy?: PageMetaCopy;
+    terms?: PageMetaCopy;
   };
 
   header: {
@@ -109,6 +131,8 @@ export interface Copy {
     manifesto: string;
     openApp: string;
     help: string;
+    privacy: string;
+    terms: string;
     legal: string;
   };
 
@@ -206,4 +230,5 @@ export interface Copy {
   };
 
   company?: CompanyCopy;
+  legal?: LegalCopy;
 }

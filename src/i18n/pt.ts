@@ -56,6 +56,8 @@ const pt: Copy = {
     manifesto: 'Manifesto',
     openApp: 'Abrir a aplicação',
     help: 'Ajuda',
+    privacy: 'Privacidade',
+    terms: 'Termos',
     legal:
       'Feito com carinho para quem partilha um telhado. Disponível em English, Português, Español, Français, Italiano e Deutsch.',
   },

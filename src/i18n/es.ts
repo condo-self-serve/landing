@@ -56,6 +56,8 @@ const es: Copy = {
     manifesto: 'Manifiesto',
     openApp: 'Abrir la aplicación',
     help: 'Ayuda',
+    privacy: 'Privacidad',
+    terms: 'Términos',
     legal:
       'Hecho con cariño para quienes comparten un tejado. Disponible en English, Português, Español, Français, Italiano y Deutsch.',
   },
