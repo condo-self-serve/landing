@@ -27,45 +27,25 @@ export interface CtaCopy {
   button: string;
 }
 
-/** The page for management companies. Optional until every locale has it: a locale without it has no such page. */
-export interface CompanyCopy {
-  heroEyebrow: string;
-  heroTitle: string;
-  heroLede: string;
-  heroAlt: string;
-  ctaPrimary: string;
-  painEyebrow: string;
-  painTitle: string;
-  pains: { kicker: string; title: string; body: string }[];
-  /** What changes for the company: outcomes only, never how the product does it. */
-  outcomesEyebrow: string;
-  outcomesTitle: string;
-  outcomes: { title: string; body: string }[];
-  /** What happens after someone asks for a demo. */
-  nextEyebrow: string;
-  nextTitle: string;
-  next: { title: string; body: string }[];
-  cta: CtaCopy;
-  /** The "Book a demo" form. */
-  demo: {
-    title: string;
-    intro: string;
-    name: string;
-    nameRequired: string;
-    email: string;
-    emailRequired: string;
-    company: string;
-    buildings: string;
-    message: string;
-    messagePlaceholder: string;
-    submit: string;
-    note: string;
-    sentTitle: string;
-    sentBody: string;
-    close: string;
-    error: string;
-    errorBusy: string;
-  };
+/** The "Book a demo" form, the site's one call to action: for a single building or for a company with many. */
+export interface DemoCopy {
+  title: string;
+  intro: string;
+  name: string;
+  nameRequired: string;
+  email: string;
+  emailRequired: string;
+  company: string;
+  buildings: string;
+  message: string;
+  messagePlaceholder: string;
+  submit: string;
+  note: string;
+  sentTitle: string;
+  sentBody: string;
+  close: string;
+  error: string;
+  errorBusy: string;
 }
 
 /** A paragraph, or a bullet list when given as an array. */
@@ -98,14 +78,11 @@ export interface Copy {
     neighbours: PageMetaCopy;
     manifesto: PageMetaCopy;
     notFound: PageMetaCopy;
-    company?: PageMetaCopy;
     privacy?: PageMetaCopy;
     terms?: PageMetaCopy;
   };
 
   header: {
-    /** Menu label for the management company page, where the locale has one. */
-    company?: string;
     why: string;
     features: string;
     neighbours: string;
@@ -151,10 +128,10 @@ export interface Copy {
     /** titleAccent, when set, is rendered before title with the golden
      *  accent-underline highlight (same treatment as the hero). */
     golden: { label: string; titleAccent?: string; title: string; body: string }[];
-    peekEyebrow: string;
-    peekTitle: string;
-    peekAlt: string;
-    peekCaption: string;
+    /** The two ways a building is run, side by side: the site speaks to both at once. */
+    pathsEyebrow: string;
+    pathsTitle: string;
+    paths: { kicker: string; title: string; body: string }[];
     quote: string;
     quoteCite: string;
     momentsEyebrow: string;
@@ -229,6 +206,6 @@ export interface Copy {
     button: string;
   };
 
-  company?: CompanyCopy;
+  demo: DemoCopy;
   legal?: LegalCopy;
 }

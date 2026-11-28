@@ -583,34 +583,6 @@ h3 {
 
 /* ---------- app screenshots ---------- */
 
-/* Product screenshots keep their natural aspect ratio inside splits and get a
-   window-style frame so they read as "the real app", not a photo. */
-.split__media--app img {
-  aspect-ratio: auto;
-  border-radius: 12px;
-  border: 1px solid rgba(14, 42, 71, 0.12);
-  box-shadow: 0 24px 60px rgba(14, 42, 71, 0.16);
-}
-
-.app-showcase {
-  margin-top: 48px;
-}
-
-.app-showcase img {
-  width: 100%;
-  border-radius: 14px;
-  border: 1px solid rgba(14, 42, 71, 0.12);
-  box-shadow: 0 32px 80px rgba(14, 42, 71, 0.22);
-}
-
-.app-showcase figcaption {
-  text-align: center;
-  margin-top: 18px;
-  font-size: 15px;
-  color: var(--cc-slate);
-  font-weight: 600;
-}
-
 /* A phone screenshot in a split: narrow, tall, with a plain device edge. */
 .split__media--phone {
   display: flex;

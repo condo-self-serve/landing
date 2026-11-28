@@ -6,10 +6,16 @@ The Condoclar marketing site — React 18 + Ant Design 5 (the same stack as the 
 
 | Route | Purpose |
 |---|---|
-| `/` | The Why — Sinek-style golden circle, emotional core, FAQ (with FAQPage JSON-LD) |
-| `/features/` | The What — every feature framed by the benefit it gives the community |
-| `/neighbours/` | The shared vendor directory story — neighbours helping neighbours |
+| `/` | The Why: one story for self-managed buildings and management companies, the two ways to run a building, FAQ (with FAQPage JSON-LD) |
+| `/features/` | What changes: outcomes told twice, for whoever runs the building and whoever lives in it |
+| `/neighbours/` | Tradespeople passed on between buildings: neighbours helping neighbours |
 | `/manifesto/` | Seven beliefs behind the product |
+
+## Voice
+
+- One site for both audiences. There is no separate page or menu link for management companies: every page speaks to the neighbours who run their own building and to the companies that manage many.
+- Say what changes, not how. The site does not list features and shows no product screenshots; the product is shown in a demo. Every call to action opens the "Book a demo" form.
+- Photographs only (see Media). UK English spelling, and no em dashes.
 
 ## How prerendering works
 
@@ -26,7 +32,7 @@ Per-page metadata lives in **`src/siteMeta.ts`** — the single source of truth 
 
 ## Languages
 
-The site ships in the app's six languages: English (`/`), Português (`/pt/`), Español (`/es/`), Français (`/fr/`), Italiano (`/it/`) and Deutsch (`/de/`) — 24 prerendered pages with per-locale `<html lang>`, titles, descriptions and `hreflang` alternates (x-default → English).
+The site ships in the app's six languages: English (`/`), Português (`/pt/`), Español (`/es/`), Français (`/fr/`), Italiano (`/it/`) and Deutsch (`/de/`) — every page prerendered with per-locale `<html lang>`, titles, descriptions and `hreflang` alternates (x-default → English).
 
 - **All copy** lives in `src/i18n/<locale>.ts` — pages hold structure only. Add or change prose there, never in components.
 - **Autoload**: an inline script in `index.html` redirects first-time visitors on unprefixed pages to their `navigator.language` if we publish it. An explicit choice from the header's language switcher is stored in `localStorage['condoclar-lang']` and always wins. Crawlers (no JS) get English + hreflang.

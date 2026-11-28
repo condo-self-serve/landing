@@ -1,21 +1,21 @@
 import { Button } from 'antd';
 import { ArrowRightOutlined } from '@ant-design/icons';
 import type { CtaCopy } from '../i18n/types';
-import { useComingSoon } from './ComingSoon';
+import { useDemoRequest } from './DemoRequest';
 
-/** `onAction` replaces what the button does; without it the sign-ups-paused notice opens. */
-export default function CtaBand({ cta, onAction }: { cta: CtaCopy; onAction?: () => void }) {
-  const comingSoon = useComingSoon();
+/** The closing band of every page. Its button opens the "Book a demo" form: the product is shown in a conversation, not on the site. */
+export default function CtaBand({ cta }: { cta: CtaCopy }) {
+  const demo = useDemoRequest();
 
   return (
     <section className="section--ink cta-band">
       <div className="container">
         <h2>{cta.title}</h2>
         <p>{cta.body}</p>
-        <Button type="primary" size="large" onClick={onAction ?? comingSoon.open} icon={<ArrowRightOutlined />} iconPosition="end">
+        <Button type="primary" size="large" onClick={demo.open} icon={<ArrowRightOutlined />} iconPosition="end">
           {cta.button}
         </Button>
-        {comingSoon.modal}
+        {demo.modal}
       </div>
     </section>
   );

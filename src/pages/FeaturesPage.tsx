@@ -1,34 +1,19 @@
-import {
-  AuditOutlined,
-  CalendarOutlined,
-  CheckSquareOutlined,
-  EuroCircleOutlined,
-  FileProtectOutlined,
-  FileTextOutlined,
-  GlobalOutlined,
-  NotificationOutlined,
-  ShopOutlined,
-  TeamOutlined,
-  ToolOutlined,
-} from '@ant-design/icons';
+import { HomeOutlined, SolutionOutlined } from '@ant-design/icons';
 import { useCopy } from '../i18n';
 import CtaBand from '../components/CtaBand';
 
 // Structure (images, icons, layout) stays here; all prose lives in the copy
-// decks. Order must match copy.features.clusters and each cluster's features.
+// decks. Order must match copy.features.clusters. Photographs only: what the
+// product looks like is shown in a demo, never on the site.
 const CLUSTER_MEDIA = [
-  { src: '/media/app-vote.webp', appShot: true, reverse: false },
-  { src: '/media/app-fees.webp', appShot: true, reverse: true },
-  { src: '/media/app-jobs.webp', appShot: true, reverse: false },
-  { src: '/media/belong-steps.jpg', appShot: false, reverse: true },
+  { src: '/media/craft-hands.jpg', reverse: false },
+  { src: '/media/belong-steps.jpg', reverse: true },
+  { src: '/media/manifesto-evening.jpg', reverse: false },
+  { src: '/media/band-balcony.jpg', reverse: true },
 ];
 
-const CLUSTER_ICONS = [
-  [<CalendarOutlined key="i" />, <CheckSquareOutlined key="i" />],
-  [<EuroCircleOutlined key="i" />, <AuditOutlined key="i" />, <FileProtectOutlined key="i" />, <FileTextOutlined key="i" />],
-  [<ToolOutlined key="i" />, <ShopOutlined key="i" />],
-  [<TeamOutlined key="i" />, <NotificationOutlined key="i" />, <GlobalOutlined key="i" />],
-];
+// Each theme is told twice: for whoever runs the building, then for whoever lives in it.
+const VOICE_ICONS = [<SolutionOutlined key="run" />, <HomeOutlined key="live" />];
 
 export default function FeaturesPage() {
   const copy = useCopy().features;
@@ -54,7 +39,7 @@ export default function FeaturesPage() {
           <section className="cluster" key={cluster.eyebrow}>
             <div className="container">
               <div className={`split${media.reverse ? ' split--reverse' : ''}`}>
-                <div className={`split__media${media.appShot ? ' split__media--app' : ''}`}>
+                <div className="split__media">
                   <img src={media.src} alt={cluster.imageAlt} loading="lazy" />
                 </div>
                 <div>
@@ -64,7 +49,7 @@ export default function FeaturesPage() {
                   <ul className="mini-features">
                     {cluster.features.map((f, fi) => (
                       <li className="mini-feature" key={f.title}>
-                        <div className="mini-feature__icon">{CLUSTER_ICONS[ci][fi]}</div>
+                        <div className="mini-feature__icon">{VOICE_ICONS[fi]}</div>
                         <div>
                           <h3>{f.title}</h3>
                           <p>

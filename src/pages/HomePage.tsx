@@ -3,12 +3,12 @@ import { ArrowRightOutlined, LockOutlined } from '@ant-design/icons';
 import { Link } from 'react-router-dom';
 import { localePath, useCopy, useLocale } from '../i18n';
 import CtaBand from '../components/CtaBand';
-import { useComingSoon } from '../components/ComingSoon';
+import { useDemoRequest } from '../components/DemoRequest';
 
 export default function HomePage() {
   const copy = useCopy().home;
   const locale = useLocale();
-  const comingSoon = useComingSoon();
+  const demo = useDemoRequest();
 
   return (
     <main>
@@ -31,7 +31,7 @@ export default function HomePage() {
               <Button
                 type="primary"
                 size="large"
-                onClick={comingSoon.open}
+                onClick={demo.open}
                 icon={<ArrowRightOutlined />}
                 iconPosition="end"
               >
@@ -40,7 +40,7 @@ export default function HomePage() {
               <Button size="large" ghost href={localePath(locale, '/features/')}>
                 {copy.ctaSecondary}
               </Button>
-              {comingSoon.modal}
+              {demo.modal}
             </div>
           </div>
         </div>
@@ -71,22 +71,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ------------------------------------------------ product peek */}
-      <section className="section section--tight">
+      {/* ------------------------------------------------ two ways to run a building */}
+      <section className="section section--parchment">
         <div className="container">
-          <div style={{ textAlign: 'center' }}>
-            <span className="eyebrow">{copy.peekEyebrow}</span>
-            <h2>{copy.peekTitle}</h2>
+          <span className="eyebrow">{copy.pathsEyebrow}</span>
+          <h2>{copy.pathsTitle}</h2>
+          <div className="card-grid card-grid--two">
+            {copy.paths.map((path) => (
+              <div className="story-card" key={path.title}>
+                <div className="story-card__kicker">{path.kicker}</div>
+                <h3>{path.title}</h3>
+                <p>{path.body}</p>
+              </div>
+            ))}
           </div>
-          <figure className="app-showcase" style={{ margin: '48px 0 0' }}>
-            <img src="/media/app-dashboard.webp" alt={copy.peekAlt} loading="lazy" />
-            <figcaption>{copy.peekCaption}</figcaption>
-          </figure>
         </div>
       </section>
 
       {/* ------------------------------------------------ pull quote */}
-      <section className="section--parchment section--tight">
+      <section className="section--tight">
         <div className="container">
           <blockquote className="pull-quote">
             {copy.quote}
@@ -96,7 +99,7 @@ export default function HomePage() {
       </section>
 
       {/* ------------------------------------------------ small moments */}
-      <section className="section">
+      <section className="section section--parchment">
         <div className="container">
           <span className="eyebrow">{copy.momentsEyebrow}</span>
           <h2>{copy.momentsTitle}</h2>
@@ -113,7 +116,7 @@ export default function HomePage() {
       </section>
 
       {/* ------------------------------------------------ neighbours teaser */}
-      <section className="section section--parchment">
+      <section className="section">
         <div className="container">
           <div className="split">
             <div className="split__media">
@@ -142,7 +145,7 @@ export default function HomePage() {
       </section>
 
       {/* ------------------------------------------------ FAQ */}
-      <section className="section">
+      <section className="section section--parchment">
         <div className="container">
           <div style={{ textAlign: 'center' }}>
             <span className="eyebrow">{copy.faqEyebrow}</span>

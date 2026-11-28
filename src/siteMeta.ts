@@ -7,12 +7,11 @@ export const SITE_URL = 'https://condoclar.eu';
 export const APP_URL = 'https://app.condoclar.eu';
 export const SITE_NAME = 'Condoclar';
 
-export type PageKey = 'home' | 'company' | 'features' | 'neighbours' | 'manifesto' | 'privacy' | 'terms' | 'notFound';
+export type PageKey = 'home' | 'features' | 'neighbours' | 'manifesto' | 'privacy' | 'terms' | 'notFound';
 
 /** Locale-less route for each page; locale prefixes are applied on top. */
 export const PAGE_PATHS: Record<PageKey, string> = {
   home: '/',
-  company: '/management-companies/',
   features: '/features/',
   neighbours: '/neighbours/',
   manifesto: '/manifesto/',
@@ -23,7 +22,6 @@ export const PAGE_PATHS: Record<PageKey, string> = {
 
 const OG_IMAGES: Record<PageKey, string> = {
   home: '/media/hero-courtyard.jpg',
-  company: '/media/manifesto-evening.jpg',
   features: '/media/feature-meeting.jpg',
   neighbours: '/media/neighbours-vendor.jpg',
   manifesto: '/media/manifesto-evening.jpg',
@@ -32,9 +30,8 @@ const OG_IMAGES: Record<PageKey, string> = {
   notFound: '/media/hero-courtyard.jpg',
 };
 
-/** Whether a locale has a page: the management company and legal pages exist only where their copy is written. */
+/** Whether a locale has a page: the legal pages exist only where their copy is written. */
 export const hasPage = (key: PageKey, locale: LocaleCode): boolean => {
-  if (key === 'company') return !!COPY[locale].company;
   if (key === 'privacy' || key === 'terms') return !!COPY[locale].legal;
   return true;
 };

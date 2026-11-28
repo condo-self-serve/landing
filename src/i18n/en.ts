@@ -1,6 +1,9 @@
 import type { Copy } from './types';
 import legal from './legal.en';
 
+// One story for everyone who looks after a building: the neighbours who run
+// their own, and the companies that manage many. The site says what changes
+// and leads to a demo; how the product does it is shown there, not here.
 const en: Copy = {
   langName: 'English',
 
@@ -8,29 +11,24 @@ const en: Copy = {
 
   meta: {
     home: {
-      title: 'Condoclar — Your condominium is a community. Run it like one.',
+      title: 'Condoclar: whoever runs your building, run it together',
       description:
-        'Condoclar takes the busywork out of running a condominium — meetings, votes, budgets, maintenance and trusted local vendors — so neighbours can focus on their shared home, and on each other.',
+        'Condoclar is one calm place for the people who live in a condominium and the people who look after it. For self-managed buildings and for management companies.',
     },
     features: {
-      title: 'Features — Everything your condo needs, nothing it doesn’t | Condoclar',
+      title: 'What changes: a calmer week in every building | Condoclar',
       description:
-        'Meetings with agendas and minutes, formal votes and ballots, transparent budgets and fees, maintenance jobs, monthly reports and a shared vendor directory — Condoclar in detail.',
+        'What Condoclar changes for the people who run a condominium and for the people who live in it: nothing gets lost, decisions stick, and nobody has to chase.',
     },
     neighbours: {
-      title: 'Neighbours helping neighbours — the shared vendor directory | Condoclar',
+      title: 'Neighbours helping neighbours: tradespeople you can trust | Condoclar',
       description:
-        'Good tradespeople travel by word of mouth. Condoclar lets nearby condominiums share and rate trusted vendors with each other — privately, never on the public internet.',
+        'Good tradespeople travel by word of mouth. Condoclar lets buildings near each other pass on the ones they rely on, privately and never on the public internet.',
     },
     manifesto: {
-      title: 'The Condoclar Manifesto — Why we build this | Condoclar',
+      title: 'The Condoclar manifesto: why we build this | Condoclar',
       description:
-        'We believe a condominium is a community, not a cost centre. Read the seven beliefs behind Condoclar and why we build software that gets out of the way.',
-    },
-    company: {
-      title: 'Condoclar for management companies: every building, one board',
-      description:
-        'Condoclar gives management companies one place to run every condominium they manage. Book a demo and we will show you how it would work for your buildings.',
+        'We believe a condominium is a community, and that the people who look after it deserve their time back. Read the seven beliefs behind Condoclar.',
     },
     privacy: {
       title: 'Privacy policy | Condoclar',
@@ -43,14 +41,13 @@ const en: Copy = {
     },
     notFound: {
       title: 'Page not found | Condoclar',
-      description: 'This page doesn’t exist — but your community does. Head back home.',
+      description: 'This page does not exist, but your community does. Head back home.',
     },
   },
 
   header: {
-    company: 'For management companies',
     why: 'Why',
-    features: 'Features',
+    features: 'What changes',
     neighbours: 'Neighbours',
     manifesto: 'Manifesto',
     openApp: 'Open Condoclar',
@@ -60,17 +57,17 @@ const en: Copy = {
   comingSoon: {
     eyebrow: 'Pardon our dust',
     title: 'Something new is on the way',
-    body: 'Condoclar is getting a big redesign, and we’re heads-down building it. Sign-ups are paused while we do — we’d rather you meet the new Condoclar than the old one.',
+    body: 'Condoclar is getting a big redesign, and we’re heads-down building it. Sign-ups are paused while we do. We’d rather you meet the new Condoclar than the old one.',
     comeBack: 'Check back in about a month. It’ll be worth the wait.',
     button: 'See you then',
   },
 
   footer: {
     tagline:
-      'A condominium is a community. Condoclar is its digital home — removing the busywork so neighbours can focus on the good.',
+      'A condominium is a community. Condoclar is the calm place where the people who live there and the people who look after it meet.',
     why: 'Why Condoclar',
-    features: 'Features',
-    neighbours: 'Neighbours & vendors',
+    features: 'What changes',
+    neighbours: 'Neighbours and vendors',
     manifesto: 'Manifesto',
     openApp: 'Open the app',
     help: 'Help',
@@ -81,205 +78,193 @@ const en: Copy = {
   },
 
   home: {
-    heroAlt:
-      'Neighbours talking and laughing over drinks beside the pool of their modern condominium',
-    heroLine1: 'It’s not just a building.',
-    heroLine2Pre: 'It’s your home, ',
-    heroAccent: 'shared',
+    heroAlt: 'Neighbours talking and laughing over drinks beside the pool of their modern condominium',
+    heroLine1: 'Whoever runs your building,',
+    heroLine2Pre: 'run it ',
+    heroAccent: 'together',
     heroLede:
-      'Condoclar takes the busywork out of running a condominium — the meetings, the money, the maintenance — so neighbours can focus on what actually matters: each other.',
-    ctaPrimary: 'Bring your condo together',
-    ctaSecondary: 'See how it works',
+      'Condoclar is one calm place for the people who live in a condominium and the people who look after it. It works the same whether that is a board of volunteers or a management company with buildings all over town.',
+    ctaPrimary: 'Book a demo',
+    ctaSecondary: 'See what changes',
     whyEyebrow: 'Start with why',
-    whyTitle1: 'We didn’t set out to build condo software.',
-    whyTitle2: 'We set out to give neighbours their evenings back.',
+    whyTitle1: 'A building runs on people.',
+    whyTitle2: 'Most of their time goes on keeping track.',
     whyLede:
-      'Every condominium is a community waiting to happen. What stands in the way is rarely the people — it’s the paperwork. The chasing, the confusion, the meeting that goes nowhere. Remove that, and something remarkable is left: neighbours.',
+      'Owners want to know what is happening. The people running the building want to get on with it. In between sit the phone calls, the emails, the group chat and the folder nobody can find. Take that away and what is left is a building that is simply looked after.',
     golden: [
       {
         label: 'Why',
-        title: 'Because a shared home deserves a shared voice',
-        body: 'We believe the best communities aren’t managed at people; they’re run with them. When everyone can see, everyone can speak, and everyone can help, a building becomes a neighbourhood.',
+        title: 'Because looking after a shared home should not be this hard',
+        body: 'Nobody joins the board, or starts a management company, to chase messages. They do it to look after buildings and the people in them. We built Condoclar to give them that job back.',
       },
       {
         label: 'How',
-        title: 'By making everything visible and every voice count',
-        body: 'Transparent budgets anyone can read. Decisions made by ballot, not by whoever shouted last. When owners can see the work and managers work in the open, trust flows both ways.',
+        title: 'By putting everyone on the same page',
+        body: 'Owners, the board and the manager see the same picture of the building: what was asked, what was decided and what was done. When nobody has to ask, nobody has to chase, and trust has room to grow.',
       },
       {
         label: 'What',
         titleAccent: 'Managed or self-managed',
-        title: ', one calm home for your condo',
-        body: 'Meetings, votes, budgets, fees, maintenance jobs, documents, monthly reports and a shared vendor directory. Owners, committees and administrators all see the same picture, in six languages.',
+        title: ', one calm place',
+        body: 'One home for the life of a condominium, in six languages. Run it yourselves, or with the company that manages it for you. Either way, everyone meets in the same place.',
       },
     ],
-    peekEyebrow: 'See it working',
-    peekTitle: 'One calm dashboard, not seventeen group chats',
-    peekAlt:
-      'The Condoclar dashboard: members, recent activity across votes, jobs and vendors, and quick links to every area',
-    peekCaption: 'The real thing — everything your condo decided, spent and fixed, in one place.',
+    pathsEyebrow: 'Two ways to run a building',
+    pathsTitle: 'One place for both',
+    paths: [
+      {
+        kicker: 'You run your own building',
+        title: 'For the neighbours who volunteered',
+        body: 'You have a day job and a building to look after. Condoclar keeps the building in order between meetings, so the evenings you give to it are short, and handing over to the next board is painless.',
+      },
+      {
+        kicker: 'You manage buildings for a living',
+        title: 'For the team with a full inbox',
+        body: 'Every building, every owner and every request in front of your whole team. Less time working out who asked for what, more time doing it, and owners who can see that it is in hand.',
+      },
+    ],
     quote: '“People don’t buy what you do; they buy why you do it.”',
-    quoteCite: '— Simon Sinek. Our why: bringing out the best in every community.',
+    quoteCite: 'Simon Sinek. Our why: giving the people who look after buildings their time back.',
     momentsEyebrow: 'The small moments',
-    momentsTitle: 'What changes when the busywork disappears',
+    momentsTitle: 'What changes when the keeping track disappears',
     moments: [
       {
-        kicker: 'Tuesday, 19:00',
+        kicker: 'A board of volunteers, Tuesday 19:00',
         title: 'The meeting that ended on time',
-        body: 'The agenda was agreed before anyone sat down. Neighbours upvoted what mattered, minutes wrote themselves into the record, and the proxy votes were already counted. Everyone was home for dinner — and nothing was left unsaid.',
+        body: 'Everyone knew what was to be decided before they sat down. The decisions were made, written down and done with. Everyone was home for dinner.',
       },
       {
-        kicker: 'Any day, any unit',
-        title: 'The budget everyone can finally see',
-        body: 'No more “ask the treasurer”. Every euro in, every euro out, every fee and every receipt — visible to every owner, all the time. Transparency isn’t a feature; it’s how neighbours stay neighbours.',
+        kicker: 'A management company, Monday 08:40',
+        title: 'Sixty messages, nothing lost',
+        body: 'A leak, a broken gate and a question about the lift, from six different buildings. By nine, each one was with the right person, and nobody had to forward a thing.',
       },
       {
-        kicker: 'Two streets over',
-        title: 'The plumber your neighbours already trust',
-        body: 'The condo across the road found him first. They rated him, noted he’s reliable and fair, and — because they’re on Condoclar too — your condo can see it. Good work travels by word of mouth. Now it travels next door.',
+        kicker: 'An owner, any day',
+        title: 'The question nobody had to ask',
+        body: 'She wanted to know about the leak on the third floor. She looked, saw it was being dealt with, and got on with her day. Nobody was interrupted to tell her.',
       },
     ],
     teaserEyebrow: 'Neighbours helping neighbours',
-    teaserTitle: 'Your best recommendation lives next door',
+    teaserTitle: 'Your best recommendation is the building next door',
     teaserProse:
-      'Condoclar quietly connects your condominium with the ones around it. Vendors your neighbouring condos trust appear in your directory — rated by real committees, with real work behind them.',
-    teaserImgAlt:
-      'Residents greeting a local tradesperson at the entrance of their modern condominium',
-    privacyPre: 'Shared between condos, ',
+      'Whoever runs a building needs people they can trust: a plumber who turns up, an electrician who charges fairly. Condoclar lets buildings near each other pass on the names they rely on.',
+    teaserImgAlt: 'Residents greeting a local tradesperson at the entrance of their modern condominium',
+    privacyPre: 'Shared between buildings, ',
     privacyStrong: 'never with the public internet',
-    privacyPost:
-      '. Your condo’s notes stay private, and only counts are shown — never your condo’s name.',
-    teaserLink: 'How the shared vendor directory works',
+    privacyPost: '. What your building keeps to itself stays with your building.',
+    teaserLink: 'How neighbours help neighbours',
     faqEyebrow: 'Questions, answered',
-    faqTitle: 'Fair questions from careful neighbours',
+    faqTitle: 'Fair questions from careful people',
     faq: [
       {
         q: 'Who is Condoclar for?',
-        a: 'Condo owners — with or without a management company. Self-managed buildings get one calm place for the volunteers who run everything. Buildings with a professional administrator invite them in too: the administrator runs the day-to-day in the same open space the owners see. Transparency works for both sides.',
+        a: 'Anyone who runs a condominium, and everyone who lives in one. Self-managed buildings use it to keep their volunteers organised. Management companies use it across every building they look after. Owners use it to see what is going on without having to ask.',
       },
       {
-        q: 'We have a professional administrator — does Condoclar replace them?',
-        a: 'No — it gives you both a better place to work. The administrator joins your condo like any member and manages meetings, budgets and jobs in the open; owners see the same numbers and records without having to ask. Fewer chasing emails for the administrator, fewer surprises for the owners.',
+        q: 'We are a management company. Do we have to change how we work?',
+        a: 'No. Most companies start with the part of the day that causes the most trouble and keep the systems they already rely on. Bring in one building or all of them, and add more when you are ready.',
       },
       {
-        q: 'Are vendor ratings public on the internet?',
-        a: 'No. Ratings and recommendations are shared only between condominiums on Condoclar that are near each other — never published to the public internet. Your condo’s private notes about a vendor stay private to your condo.',
+        q: 'We run our building ourselves. Is this too much for us?',
+        a: 'It is made for you too. Start with one thing and let the rest wait. There is nothing to install, and nothing to learn before you begin.',
       },
       {
-        q: 'What does Condoclar actually replace?',
-        a: 'The group chat where decisions get lost, the spreadsheet only one person understands, the folder of PDFs nobody can find, and the meeting that runs two hours past dinner. One calm place: meetings, votes, budgets, fees, jobs, documents and reports.',
+        q: 'Do owners need to be good with computers?',
+        a: 'No. Condoclar works in the browser on a phone, a tablet or a computer, in English, Portuguese, Spanish, French, Italian and German. Each person uses it in their own language.',
       },
       {
-        q: 'How do my neighbours join?',
-        a: 'Invite them by email, or share a join link — one tap and they’re in. Condoclar speaks English, Portuguese, Spanish, French, Italian and German, so every neighbour can use it in their own language.',
+        q: 'Who can see our information?',
+        a: 'Only the people of your building and those who manage it. An owner never sees another owner’s private matters, and nothing is published on the open internet.',
       },
       {
-        q: 'Do we have to move our finances over on day one?',
-        a: 'No. Start with whatever hurts most — meetings, a vote, or the vendor directory. When you’re ready, import your budget from a CSV and set up fee schedules. Condoclar meets your condo where it is.',
+        q: 'How do we see it?',
+        a: 'Book a demo. Tell us a little about your building or your company and we will show you how it would work for you. There is no commitment.',
       },
     ],
     cta: {
-      title: 'Your neighbours are already home. Meet them there.',
-      body: 'Start with one meeting, one vote or one trusted vendor. The community does the rest.',
-      button: 'Bring your condo together',
+      title: 'See it with your own buildings.',
+      body: 'Tell us whether you look after one building or a hundred, and we will show you how it would work for you.',
+      button: 'Book a demo',
     },
   },
 
   features: {
-    heroEyebrow: 'What Condoclar does',
-    heroTitle: 'Everything your condo needs. Nothing it doesn’t.',
+    heroEyebrow: 'What changes',
+    heroTitle: 'A calmer week, in every building.',
     heroLede:
-      'Each feature exists for one reason: to hand time and goodwill back to your community. Here’s the full picture — and why each piece matters.',
+      'We would rather show you Condoclar than list everything it does. So here is what changes: for the people who run a building, and for the people who live in it.',
     heroAlt: 'Residents having a relaxed meeting on the rooftop terrace of a modern building',
     clusters: [
       {
-        eyebrow: 'Decide together',
-        title: 'Meetings and votes that belong to everyone',
+        eyebrow: 'Nothing gets lost',
+        title: 'Every request ends up somewhere',
         intro:
-          'The condo meeting is where community is made or lost. Condoclar makes it something neighbours look forward to — short, fair, and finished on time.',
-        imageAlt: 'Condoclar vote screen showing a live ballot with results, quorum and participation',
+          'A dripping tap or a broken gate should not depend on who happened to pick up the phone.',
+        imageAlt: 'The skilled hands of a craftsman carefully repairing the hinge of an old wooden door',
         features: [
           {
-            title: 'Meetings that respect everyone’s evening',
-            body: 'Neighbours propose agenda items and upvote what matters. RSVPs, proxy voting, calendar invites and minutes recorded forever.',
-            so: 'So the meeting is about deciding, not arguing about what to discuss.',
+            title: 'If you run the building',
+            body: 'Everything that needs doing is in one place, with someone clearly responsible for it.',
+            so: 'So nothing waits in an inbox or in somebody’s memory.',
           },
           {
-            title: 'Votes and ballots, done properly',
-            body: 'Formal votes with real ballots, clear outcomes and a permanent record — including the owners who couldn’t make it to the room.',
-            so: 'So decisions are made by the community, not by whoever stayed latest.',
+            title: 'If you live in it',
+            body: 'Say it once, in your own words, and see what happens next.',
+            so: 'So you never wonder whether anyone heard you.',
           },
         ],
       },
       {
-        eyebrow: 'Money in the open',
-        title: 'Finances every neighbour can read',
-        intro:
-          'Most tension in a condominium is really about money nobody can see. Condoclar puts every euro in daylight — and takes the awkward conversations off people’s shoulders. Whether a volunteer treasurer or a professional administrator keeps the books, every owner reads the same numbers.',
-        imageAlt: 'Condoclar fees screen with the fee schedule, expected and collected totals per unit',
-        features: [
-          {
-            title: 'Budgets everyone can read',
-            body: 'Categories, transactions and running totals in plain sight, with CSV import and a preview before anything is committed.',
-            so: 'So “where does the money go?” is a question nobody needs to ask.',
-          },
-          {
-            title: 'Fees without the awkwardness',
-            body: 'Fee schedules, payment tracking and a clear overview of who has paid — handled by the system, not by a neighbour knocking on doors.',
-            so: 'So money never has to come between neighbours.',
-          },
-          {
-            title: 'Documents, safe and findable',
-            body: 'Contracts, financial documents and files in one place with visibility controls decided by your condo.',
-            so: 'So the answer is never “it’s in someone’s drawer at home”.',
-          },
-          {
-            title: 'Monthly reports, written for humans',
-            body: 'A clear monthly summary of activity, finances and decisions — generated for you.',
-            so: 'So everyone stays informed without anyone doing the informing.',
-          },
-        ],
-      },
-      {
-        eyebrow: 'Care for the building',
-        title: 'From “someone should…” to done',
-        intro:
-          'A building stays loved when small problems get fixed early, by people you trust. Condoclar turns maintenance from a burden into a rhythm.',
-        imageAlt: 'Condoclar jobs board tracking maintenance requests from submission through completion',
-        features: [
-          {
-            title: 'Maintenance jobs with a memory',
-            body: 'Report a problem, discuss it, vote on priorities, link a trusted vendor and track the job to completion — with photos of the finished work.',
-            so: 'So small problems get fixed before they become big ones.',
-          },
-          {
-            title: 'A vendor directory shared with condos near you',
-            body: 'Tradespeople recommended and rated by real neighbouring condominiums — privately, never on the public internet.',
-            so: 'So you hire on your neighbours’ word, not a stranger’s review.',
-          },
-        ],
-      },
-      {
-        eyebrow: 'Room for everyone',
-        title: 'A community that’s easy to join and easy to hear',
-        intro:
-          'Software only builds community if every neighbour can take part — whatever their language, schedule or patience for apps.',
+        eyebrow: 'Decisions that stick',
+        title: 'Decide once, and write it down',
+        intro: 'Buildings argue about the same things twice when nobody can find what was agreed.',
         imageAlt: 'Neighbours with young children sharing a barbecue in the communal garden of a modern condominium',
         features: [
           {
-            title: 'Members, invitations and join links',
-            body: 'Invite by email or share a join link — one tap and they’re in, with roles that keep duties clear.',
-            so: 'So joining is the easiest thing your building does.',
+            title: 'If you run the building',
+            body: 'Meetings and votes are prepared, held and recorded next to the work they lead to.',
+            so: 'So a decision turns into action without anyone typing it out again.',
           },
           {
-            title: 'Notifications that respect attention',
-            body: 'Each neighbour chooses what to be told about and how.',
-            so: 'So the app works for you — never the other way round.',
+            title: 'If you live in it',
+            body: 'Have your say even when you cannot be in the room, and read what was decided afterwards.',
+            so: 'So the outcome belongs to everyone, not to whoever stayed latest.',
+          },
+        ],
+      },
+      {
+        eyebrow: 'Money without the awkwardness',
+        title: 'What was spent, and on what',
+        intro: 'Most tension in a building is really about money that nobody can account for.',
+        imageAlt: 'A modern apartment building at dusk with warmly lit balconies and windows',
+        features: [
+          {
+            title: 'If you run the building',
+            body: 'What the building costs, who is owed and what is still to pay sit beside the work they belong to.',
+            so: 'So the end of the month is a look, not a week of paperwork.',
           },
           {
-            title: 'Six languages, one community',
-            body: 'English, Português, Español, Français, Italiano and Deutsch. Every neighbour participates in the language they think in.',
-            so: 'So language is never the reason someone stays quiet.',
+            title: 'If you live in it',
+            body: 'The building’s money is kept in order by the people responsible for it.',
+            so: 'So a question about money gets a straight answer.',
+          },
+        ],
+      },
+      {
+        eyebrow: 'Everyone in the loop',
+        title: 'Told once, and told properly',
+        intro: 'A notice on the lift door reaches the people who happened to walk past it.',
+        imageAlt: 'Two neighbours chatting across the balconies of a modern building, one handing over a bowl of lemons',
+        features: [
+          {
+            title: 'If you run the building',
+            body: 'Tell the whole building, or only the people concerned, and know that it arrived.',
+            so: 'So you are not asked the same question forty times.',
+          },
+          {
+            title: 'If you live in it',
+            body: 'Hear what matters to you, in your own language.',
+            so: 'So news about your home reaches you before the rumour does.',
           },
         ],
       },
@@ -287,9 +272,9 @@ const en: Copy = {
     quote:
       'Software should disappear into the background, the way good plumbing does. You notice it only by the calm it leaves behind.',
     cta: {
-      title: 'Less admin. More neighbourhood.',
-      body: 'Start with the feature your condo needs most — the rest will be waiting when you’re ready.',
-      button: 'Bring your condo together',
+      title: 'Less keeping track. More looking after.',
+      body: 'Book a demo and we will show you what this looks like for your building, or for all of them.',
+      button: 'Book a demo',
     },
   },
 
@@ -297,205 +282,141 @@ const en: Copy = {
     heroEyebrow: 'Neighbours helping neighbours',
     heroTitle: 'Good work travels by word of mouth. Now it travels next door.',
     heroLede:
-      'The best plumber in town isn’t on page one of a search engine. He’s the one the condo across the road has trusted for years. Condoclar lets them tell you.',
+      'The best plumber in town is not on page one of a search engine. He is the one the building across the road has relied on for years. Condoclar lets them tell you.',
     heroAlt: 'Residents welcoming a tradesperson at the entrance of their modern condominium',
     oldEyebrow: 'The old way',
-    oldTitle: 'Every condo solves the same problem alone',
+    oldTitle: 'Every building solves the same problem alone',
     oldP1:
-      'A pipe bursts. The committee searches, guesses, and hopes. Three quotes from strangers, a review site full of people you’ve never met, and a decision made on faith. Meanwhile, fifty metres away, another condominium already knows exactly who to call — they just have no way to tell you.',
+      'A pipe bursts. Whoever runs the building searches, guesses and hopes: three quotes from strangers, a review site full of people nobody has met, and a decision made on faith. Meanwhile, fifty metres away, another building already knows exactly who to call. It just has no way to say so.',
     oldP2:
-      'That knowledge — who shows up, who charges fairly, who does it right the first time — is the most valuable thing a community owns. It shouldn’t evaporate at the property line.',
+      'Who shows up, who charges fairly and who gets it right the first time is some of the most valuable knowledge a building has. It should not stop at the front door.',
     wayEyebrow: 'The Condoclar way',
-    wayTitle: 'How the shared directory works',
+    wayTitle: 'Word of mouth, written down',
     steps: [
       {
-        title: 'Add — or simply discover',
-        body: 'Add the vendors your condo already trusts, with contact details and where they’re based. Set your condo’s location, and tradespeople that condos within range work with appear in your directory automatically — with distance, categories and ways to reach them.',
+        title: 'Someone finds a good one',
+        body: 'A board, or a management company, has a tradesperson they would call again without thinking twice.',
       },
       {
-        title: 'Rate, and mark who you work with',
-        body: 'After the work is done, leave a rating in plain words — signed with your name and condo, the way you’d tell a neighbour over coffee. Mark the vendor as one your condo works with; keep private notes (who to call, agreed prices) that only your condo sees.',
+        title: 'They say so',
+        body: 'In plain words, signed, the way you would tell a neighbour over coffee.',
       },
       {
-        title: 'The whole street benefits',
-        body: 'Nearby condos see the rating, the “condos work with them” count and the finished jobs — and you see theirs. Every review saves a committee somewhere an evening of anxious googling. Trust compounds, block by block.',
+        title: 'The next building benefits',
+        body: 'Buildings nearby can see who is trusted, and so can every other building the same company looks after. Trust builds, street by street.',
       },
     ],
     proofEyebrow: 'Proof of work',
     proofTitle: 'Not promises. Finished jobs.',
     proofP1:
-      'When a condo links a vendor to a maintenance job and completes it, that work — with photos — becomes part of the vendor’s history. A track record built from real invoices and real buildings, not marketing.',
+      'A recommendation here is backed by work that was really done, in a real building, for people who paid for it. It is a track record, not an advertisement.',
     proofP2:
-      'It’s good for the tradespeople too. The ones who show up on time and do honest work finally get what they’ve always deserved: a reputation that spreads.',
-    proofButton: 'Add your condo’s trusted vendors',
+      'It is good for the tradespeople too. The ones who turn up on time and do honest work finally get what they have always deserved: a reputation that spreads.',
+    proofButton: 'Book a demo',
     proofImgAlt: 'The skilled hands of a craftsman carefully repairing the hinge of an old wooden door',
     trustEyebrow: 'Built on trust, wrapped in privacy',
     trustTitle: 'Shared with neighbours. Never with the internet.',
     trust: [
       {
-        kicker: 'Rated by committees',
-        title: 'Ratings from condos, not strangers',
-        body: 'Reviews come from named neighbours in real condominiums who paid real invoices. “Quality is OK — but he’s a super nice guy and very reasonably priced” tells you more than five anonymous stars ever could.',
+        kicker: 'From people who paid',
+        title: 'Recommendations from buildings, not strangers',
+        body: 'One honest sentence from the building across the road tells you more than five anonymous stars ever could.',
       },
       {
         kicker: 'Trust, made visible',
-        title: '“Three condos work with them”',
-        body: 'Each condo can mark a vendor as one they work with. Others see the count — a quiet, powerful signal — while your condo’s name is never shown.',
+        title: 'See who is relied on',
+        body: 'You can tell when several buildings keep going back to the same tradesperson, without anyone’s name being given away.',
       },
       {
-        kicker: 'Private notes',
-        title: 'Your condo’s knowledge stays yours',
-        body: 'Who to call, agreed prices, what to watch out for — private notes only your condo can see, attached to the shared record.',
+        kicker: 'Yours alone',
+        title: 'What you keep to yourself stays yours',
+        body: 'Your own notes, your agreed prices and your arrangements are for your building only.',
       },
       {
         kicker: 'Never public',
         title: 'A commons, not content',
-        body: 'Nothing here is published to the open web. Ratings and recommendations flow only between condominiums on Condoclar — a commons for communities, not content for crawlers.',
+        body: 'Nothing here is published on the open web. It passes between buildings on Condoclar and goes no further.',
       },
     ],
     bandAlt: 'Two neighbours chatting across the balconies of a modern building, one handing over a bowl of lemons',
     bandCaption: 'Recommendations have always travelled neighbour to neighbour. Condoclar just writes them down.',
     cta: {
       title: 'Be the neighbour who found the good one.',
-      body: 'Your condo’s trusted vendors could save the building next door a very bad week. Share them.',
-      button: 'Start your directory',
+      body: 'The people you trust could save the building next door a very bad week.',
+      button: 'Book a demo',
     },
   },
 
   manifesto: {
     heroEyebrow: 'The Condoclar manifesto',
     heroTitle: 'Seven things we believe about the places we share',
-    heroLede: 'We wrote these before we wrote a line of code. When a feature fights them, the feature loses.',
+    heroLede: 'We wrote these before we wrote a line of code. When the product fights them, the product loses.',
     heroAlt: 'A modern apartment building at dusk with warmly lit balconies and windows',
     beliefs: [
       {
         title: 'A condominium is a community, not a cost centre.',
-        body: 'Behind every unit number is a person who chose to live here. The spreadsheet forgets that. We refuse to. Every feature we build starts with the people, not the paperwork.',
+        body: 'Behind every unit number is a person who chose to live here, and behind every repair is a person who arranged it. The spreadsheet forgets both. We refuse to.',
       },
       {
         title: 'Busywork is a thief.',
-        body: 'It steals evenings from volunteers, patience from committees, and goodwill from buildings. Every hour spent chasing a receipt is an hour not spent being a neighbour. We build to give that hour back.',
+        body: 'It steals evenings from volunteers and whole days from the people who manage buildings for a living. Every hour spent chasing a message is an hour not spent looking after the building. We build to give that hour back.',
       },
       {
-        title: 'Transparency is a form of kindness.',
-        body: 'Most conflict between neighbours isn’t malice — it’s missing information. When the budget is open, the minutes are public and the votes are counted in the light, suspicion has nowhere to grow.',
+        title: 'Being able to see is a form of kindness.',
+        body: 'Most conflict in a building is not malice. It is missing information. When owners can see that something is in hand, they stop having to ask, and the people doing the work stop having to prove it.',
       },
       {
         title: 'Every voice, not the loudest voice.',
-        body: 'The neighbour who works nights deserves the same say as the one who never misses a meeting. Ballots, proxies and agendas built together mean decisions belong to everyone — including the quiet ones.',
+        body: 'The neighbour who works nights deserves the same say as the one who never misses a meeting. Decisions should belong to everyone, including the quiet ones.',
       },
       {
         title: 'Trust is local.',
-        body: 'A five-star review from a stranger is worth less than one sentence from the condo across the road. We move recommendations the way they’ve always really moved: neighbour to neighbour — never through the public internet.',
+        body: 'A five-star review from a stranger is worth less than one sentence from the building across the road. Recommendations should move the way they always have: neighbour to neighbour, and never through the public internet.',
       },
       {
         title: 'Software should get out of the way.',
-        body: 'The goal was never more time in an app. It’s less. Condoclar succeeds when it disappears — when the meeting ends on time, the fee is simply paid, and nobody has to think about us at all.',
+        body: 'The goal was never more time in an app. It is less. Condoclar succeeds when it disappears: when the meeting ends on time, the leak is fixed, and nobody has to think about us at all.',
       },
       {
         title: 'Better buildings, block by block.',
-        body: 'When one condominium runs well, it lifts the street. When condos share what they know, they lift each other. A shared home, run with care, is where better neighbourhoods begin.',
+        body: 'When one building runs well, it lifts the street. When the people who look after buildings share what they know, they lift each other. A shared home, run with care, is where better neighbourhoods begin.',
       },
     ],
-    bandAlt: 'The shared courtyard of a modern condominium at dusk — children’s bikes by a bench, neighbours chatting',
+    bandAlt: 'The shared courtyard of a modern condominium at dusk, with children’s bikes by a bench and neighbours chatting',
     bandCaption: 'The everyday beauty of shared living.',
     quote:
-      'A condominium is a community. This digital home exists to bring out the best in it — removing the busywork, and letting people focus on the good.',
-    quoteCite: '— The reason Condoclar exists',
+      'A condominium is a community. Condoclar exists to bring out the best in it: taking the keeping track away, and leaving people free to look after the place and each other.',
+    quoteCite: 'The reason Condoclar exists',
     cta: {
-      title: 'If you believe this too, you’re already one of us.',
-      body: 'Bring these beliefs to your building. We’ll bring the software.',
-      button: 'Start with your condo',
+      title: 'If you believe this too, you are already one of us.',
+      body: 'Bring these beliefs to your building, or to all the buildings you look after. We will bring the rest.',
+      button: 'Book a demo',
     },
   },
 
-  company: {
-    heroEyebrow: 'For management companies',
-    heroTitle: 'Every building. Every request. One board.',
-    heroLede:
-      'Condoclar gives your team one calm place to run every condominium you manage, so the day goes on fixing things instead of keeping track of them. Talk to us and we will show you how.',
-    heroAlt: 'A modern apartment building at dusk with warmly lit balconies and windows',
-    ctaPrimary: 'Book a demo',
-    painEyebrow: 'The job behind the job',
-    painTitle: 'Most of the day goes on keeping track',
-    pains: [
-      {
-        kicker: 'Monday, 08:40',
-        title: 'Sixty messages, six places',
-        body: 'A leak, a broken gate, a missed call about the lift. Before anyone can fix anything, somebody has to work out which building each one is about.',
-      },
-      {
-        kicker: 'Wednesday, 15:10',
-        title: '“Any update on the leak?”',
-        body: 'The work is in hand, but the owner cannot see that. So they ask again, and someone stops what they are doing to answer.',
-      },
-      {
-        kicker: 'The last Friday of the month',
-        title: 'The report nobody has time to write',
-        body: 'Every building wants to know what was done. The answers are scattered across inboxes, phones and one colleague’s memory.',
-      },
-    ],
-    outcomesEyebrow: 'What changes',
-    outcomesTitle: 'A calmer week, in every building',
-    outcomes: [
-      {
-        title: 'Nothing gets lost',
-        body: 'Every request from every building is in one place, with someone clearly responsible for it.',
-      },
-      {
-        title: 'Owners stop chasing',
-        body: 'Owners can see where things stand, so your team is not interrupted to tell them.',
-      },
-      {
-        title: 'Month end stops hurting',
-        body: 'Each building gets a clear account of what was done, without a week of paperwork.',
-      },
-    ],
-    nextEyebrow: 'Finding out more',
-    nextTitle: 'The quickest way to see it is to ask',
-    next: [
-      {
-        title: 'Tell us about your company',
-        body: 'A few lines on how many buildings you manage and how you work today.',
-      },
-      {
-        title: 'We walk you through it',
-        body: 'A call with someone who knows the product, built around buildings like yours.',
-      },
-      {
-        title: 'You decide',
-        body: 'There is no commitment. If it fits, we help you get started.',
-      },
-    ],
-    cta: {
-      title: 'See your own buildings on one board.',
-      body: 'Tell us how many buildings you manage and we will arrange a call to show you how it would work for you.',
-      button: 'Book a demo',
-    },
-    demo: {
-      title: 'Book a demo',
-      intro: 'Tell us a little about your company and we will be in touch to arrange a time.',
-      name: 'Your name',
-      nameRequired: 'Please tell us your name',
-      email: 'Work email',
-      emailRequired: 'Please enter an email address we can reply to',
-      company: 'Company',
-      buildings: 'Buildings managed',
-      message: 'Anything we should know?',
-      messagePlaceholder: 'For example, a phone number and a good time to call',
-      submit: 'Request a demo',
-      note: 'We only use these details to reply to you.',
-      sentTitle: 'Thank you, we have your request',
-      sentBody: 'We will reply to the email address you gave us.',
-      close: 'Close',
-      error: 'That did not go through. Please try again in a moment.',
-      errorBusy: 'We are receiving a lot of requests right now. Please try again later.',
-    },
+  demo: {
+    title: 'Book a demo',
+    intro: 'Tell us a little about your building, or your company, and we will be in touch to arrange a time.',
+    name: 'Your name',
+    nameRequired: 'Please tell us your name',
+    email: 'Email',
+    emailRequired: 'Please enter an email address we can reply to',
+    company: 'Company or condominium',
+    buildings: 'Number of buildings',
+    message: 'Anything we should know?',
+    messagePlaceholder: 'For example, a phone number and a good time to call',
+    submit: 'Request a demo',
+    note: 'We only use these details to reply to you.',
+    sentTitle: 'Thank you, we have your request',
+    sentBody: 'We will reply to the email address you gave us.',
+    close: 'Close',
+    error: 'That did not go through. Please try again in a moment.',
+    errorBusy: 'We are receiving a lot of requests right now. Please try again later.',
   },
 
   notFound: {
     title: 'This page moved out',
-    lede: 'The page you’re looking for doesn’t live here anymore — but the community does.',
+    lede: 'The page you’re looking for doesn’t live here anymore, but the community does.',
     button: 'Back to the courtyard',
   },
 };

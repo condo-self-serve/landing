@@ -8,7 +8,7 @@ import {
 } from '@ant-design/icons';
 import { useCopy } from '../i18n';
 import CtaBand from '../components/CtaBand';
-import { useComingSoon } from '../components/ComingSoon';
+import { useDemoRequest } from '../components/DemoRequest';
 
 // Order matches copy.neighbours.trust.
 const TRUST_ICONS = [
@@ -20,7 +20,7 @@ const TRUST_ICONS = [
 
 export default function NeighboursPage() {
   const copy = useCopy().neighbours;
-  const comingSoon = useComingSoon();
+  const demo = useDemoRequest();
 
   return (
     <main>
@@ -76,13 +76,13 @@ export default function NeighboursPage() {
               <Button
                 type="primary"
                 size="large"
-                onClick={comingSoon.open}
+                onClick={demo.open}
                 icon={<ArrowRightOutlined />}
                 iconPosition="end"
               >
                 {copy.proofButton}
               </Button>
-              {comingSoon.modal}
+              {demo.modal}
             </div>
           </div>
         </div>

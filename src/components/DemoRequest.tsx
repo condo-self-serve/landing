@@ -21,15 +21,13 @@ interface DemoFormValues {
  * the Condoclar team. Call `open()` from any button and render `modal` once.
  */
 export function useDemoRequest(): { open: () => void; modal: ReactNode } {
-  const copy = useCopy().company?.demo;
+  const copy = useCopy().demo;
   const locale = useLocale();
   const [form] = Form.useForm<DemoFormValues>();
   const [visible, setVisible] = useState(false);
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
-
-  if (!copy) return { open: () => undefined, modal: null };
 
   const close = () => {
     setVisible(false);
