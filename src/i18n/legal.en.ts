@@ -99,6 +99,12 @@ const legal: LegalCopy = {
       location: 'EU (Germany)',
     },
     {
+      name: 'Cloudflare',
+      purpose: 'Carries the usage statistics from your browser to PostHog',
+      data: 'The same statistics in transit, and your IP address',
+      location: 'Worldwide network',
+    },
+    {
       name: 'GitHub',
       purpose: 'Hosting of this website (condoclar.eu)',
       data: 'IP address and browser details of website visitors',
