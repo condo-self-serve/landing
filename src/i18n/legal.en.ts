@@ -30,7 +30,7 @@ const legal: LegalCopy = {
   },
 
   // Keep in step with the services the code calls: see config.ts in the API
-  // and utils/analytics.ts, feedback.ts and googleMaps.ts in the users app.
+  // and utils/analytics.ts, posthog.ts, feedback.ts and googleMaps.ts in the users app.
   processors: [
     {
       name: '[TO CONFIRM: server hosting provider]',
@@ -91,6 +91,12 @@ const legal: LegalCopy = {
       purpose: 'Usage statistics (a Matomo installation) and the in-app feedback form',
       data: 'Pages visited, device and browser, IP address; for feedback, name, email and the feedback itself',
       location: '[TO CONFIRM: country]',
+    },
+    {
+      name: 'PostHog',
+      purpose: 'Statistics on how the app and this website are used, so we can see which parts work and which do not',
+      data: 'Pages opened and buttons pressed, your account number and IP address. The text on your screen is masked and not sent.',
+      location: 'EU (Germany)',
     },
     {
       name: 'GitHub',
@@ -196,7 +202,7 @@ const legal: LegalCopy = {
             'Session cookie: keeps you signed in to the app. Necessary; lasts up to 30 days.',
             'Language cookie (condoclar-lang): remembers your language across this website and the app. Lasts one year.',
             'Local storage: remembers choices on your device, such as an explicit language choice.',
-            'Usage statistics: the app uses Matomo, which may set cookies to tell one visit from another. This website sets no statistics cookies.',
+            'Usage statistics: the app uses Matomo and PostHog, which may set cookies to tell one visit from another. This website also uses PostHog to count which pages are read, but stores nothing in your browser to do so: it sets no statistics cookies.',
           ],
           'We use no advertising cookies and no social media trackers.',
         ],

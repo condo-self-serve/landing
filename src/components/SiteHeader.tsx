@@ -1,8 +1,7 @@
 import { Button, Dropdown } from 'antd';
 import { DownOutlined, GlobalOutlined } from '@ant-design/icons';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { useComingSoon } from './ComingSoon';
-import { hasPage, pageForPath } from '../siteMeta';
+import { APP_URL, hasPage, pageForPath } from '../siteMeta';
 import {
   COPY,
   LOCALES,
@@ -21,7 +20,6 @@ export default function SiteHeader() {
   const copy = useCopy();
   const { path } = parsePath(pathname);
   const normalised = path.endsWith('/') ? path : `${path}/`;
-  const comingSoon = useComingSoon();
   const pageKey = pageForPath(pathname).key;
 
   const nav = [
@@ -74,10 +72,11 @@ export default function SiteHeader() {
             <GlobalOutlined /> {COPY[locale].langName} <DownOutlined style={{ fontSize: 10 }} />
           </button>
         </Dropdown>
-        <Button type="primary" size="middle" onClick={comingSoon.open} className="site-header__cta">
+        {/* Anyone may sign in. Condoclar is invite only: the app itself tells
+            someone with no invitation that we will be in touch. */}
+        <Button type="primary" size="middle" href={APP_URL} className="site-header__cta">
           {copy.header.openApp}
         </Button>
-        {comingSoon.modal}
       </div>
     </header>
   );

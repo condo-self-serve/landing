@@ -41,14 +41,6 @@ const de: Copy = {
     languageLabel: 'Sprache',
   },
 
-  comingSoon: {
-    eyebrow: 'Wir bauen um',
-    title: 'Etwas Neues ist unterwegs',
-    body: 'Condoclar bekommt ein großes Redesign, und wir stecken mitten im Bau. Die Anmeldung pausiert so lange. Wir möchten, dass Sie das neue Condoclar kennenlernen, nicht das alte.',
-    comeBack: 'Schauen Sie in etwa einem Monat wieder vorbei. Das Warten wird sich lohnen.',
-    button: 'Bis dann',
-  },
-
   footer: {
     tagline:
       'Eine Eigentümergemeinschaft ist eine Gemeinschaft. Condoclar ist der ruhige Ort, an dem sich die Menschen begegnen, die dort wohnen, und die, die sich um das Haus kümmern.',

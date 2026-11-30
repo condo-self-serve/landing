@@ -1,14 +1,26 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
+import { PostHogProvider } from '@posthog/react';
 import App from './App';
+import { POSTHOG_OPTIONS, POSTHOG_TOKEN, isPostHogEnabled } from './posthog';
 
 const root = document.getElementById('root')!;
+const site = (
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+);
+// The provider adds no markup of its own, so the prerendered page still hydrates as it was written.
 const app = (
   <StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
+    {isPostHogEnabled() ? (
+      <PostHogProvider apiKey={POSTHOG_TOKEN} options={POSTHOG_OPTIONS}>
+        {site}
+      </PostHogProvider>
+    ) : (
+      site
+    )}
   </StrictMode>
 );
 

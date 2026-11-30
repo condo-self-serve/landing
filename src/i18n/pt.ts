@@ -41,14 +41,6 @@ const pt: Copy = {
     languageLabel: 'Idioma',
   },
 
-  comingSoon: {
-    eyebrow: 'Obras em curso',
-    title: 'Vem aí algo novo',
-    body: 'O Condoclar está a ser redesenhado de alto a baixo e estamos concentrados nesse trabalho. Entretanto, as inscrições estão em pausa. Preferimos que conheça o novo Condoclar em vez do antigo.',
-    comeBack: 'Volte daqui a cerca de um mês. Vai valer a pena a espera.',
-    button: 'Até lá',
-  },
-
   footer: {
     tagline:
       'Um condomínio é uma comunidade. O Condoclar é o lugar tranquilo onde se encontram quem lá vive e quem cuida dele.',

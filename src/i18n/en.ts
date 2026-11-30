@@ -54,14 +54,6 @@ const en: Copy = {
     languageLabel: 'Language',
   },
 
-  comingSoon: {
-    eyebrow: 'Pardon our dust',
-    title: 'Something new is on the way',
-    body: 'Condoclar is getting a big redesign, and we’re heads-down building it. Sign-ups are paused while we do. We’d rather you meet the new Condoclar than the old one.',
-    comeBack: 'Check back in about a month. It’ll be worth the wait.',
-    button: 'See you then',
-  },
-
   footer: {
     tagline:
       'A condominium is a community. Condoclar is the calm place where the people who live there and the people who look after it meet.',
