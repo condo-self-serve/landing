@@ -2,19 +2,23 @@ import type { LegalCopy } from './types';
 
 // The privacy policy and terms, English only. Other languages link here.
 //
-// BEFORE PUBLISHING: replace every "[TO CONFIRM: ...]" value below. The
+// BEFORE PUBLISHING: replace every "[TO CONFIRM: ...]" value below (what is left:
+// backup retention, and the hosting provider and regions in the processor table). The
 // prerender step prints a warning while any are left. Have a lawyer read both
 // documents; they were drafted from what the product does, not by one.
 
 /** The date both documents were last changed. Update it with every edit. */
-const UPDATED = '27 November 2026';
+const UPDATED = '2 December 2026';
 
-const ENTITY = '[TO CONFIRM: legal entity name]';
-const ADDRESS = '[TO CONFIRM: registered address]';
-const REGISTRATION = '[TO CONFIRM: company registration number]';
-const LAW = '[TO CONFIRM: country whose law governs]';
-const COURTS = '[TO CONFIRM: city of the competent courts]';
-const AUTHORITY = '[TO CONFIRM: data protection authority, e.g. CNPD in Portugal]';
+// For now Condoclar is a project of Molley Ltd. Details as on Companies House:
+// https://find-and-update.company-information.service.gov.uk/company/17143035
+const ENTITY = 'Molley Ltd';
+const ADDRESS = '71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom';
+const REGISTRATION = '17143035';
+// Follows from the entity being an English company. Change both if the contract should sit elsewhere.
+const LAW = 'England and Wales';
+const COURTS = 'England and Wales';
+const AUTHORITY = 'the Information Commissioner’s Office in the United Kingdom (ico.org.uk)';
 const BACKUP_DAYS = '[TO CONFIRM: number]';
 // Must be a mailbox that is read.
 const PRIVACY_EMAIL = 'privacy@condoclar.eu';
@@ -121,7 +125,7 @@ const legal: LegalCopy = {
       {
         heading: '1. Who we are',
         body: [
-          `Condoclar is operated by ${ENTITY}, ${ADDRESS}, registered under number ${REGISTRATION} ("Condoclar", "we").`,
+          `Condoclar is a project of ${ENTITY}, a company registered in England and Wales under number ${REGISTRATION}, with its registered office at ${ADDRESS} ("Condoclar", "we").`,
           `For anything about privacy, write to ${PRIVACY_EMAIL}.`,
         ],
       },
@@ -184,9 +188,9 @@ const legal: LegalCopy = {
         ],
       },
       {
-        heading: '7. Transfers outside the European Economic Area',
+        heading: '7. Transfers outside the European Economic Area and the United Kingdom',
         body: [
-          'Some of the companies above are in the United States. Where data leaves the EEA we rely on an adequacy decision, including the EU-US Data Privacy Framework where the company is certified, or on the European Commission’s standard contractual clauses.',
+          'We are established in the United Kingdom, and some of the companies above are in the United States. Where data leaves the EEA or the United Kingdom we rely on an adequacy decision, including the EU-US Data Privacy Framework and its UK extension where the company is certified, or on the European Commission’s standard contractual clauses, with the UK addendum where it is needed.',
         ],
       },
       {
@@ -229,7 +233,7 @@ const legal: LegalCopy = {
       {
         heading: '12. Your rights',
         body: [
-          'Under the GDPR you may ask for access to your data, correction, erasure, restriction, a portable copy, and you may object to processing based on legitimate interest. Where processing rests on consent you may withdraw it at any time.',
+          'Under the GDPR and the UK GDPR you may ask for access to your data, correction, erasure, restriction, a portable copy, and you may object to processing based on legitimate interest. Where processing rests on consent you may withdraw it at any time.',
           `Write to ${PRIVACY_EMAIL}. We answer within one month. Where your condominium or management company is the controller we will pass your request to them.`,
           `You may also complain to your data protection authority. Ours is ${AUTHORITY}.`,
         ],
@@ -256,7 +260,7 @@ const legal: LegalCopy = {
       {
         heading: '1. Who is who',
         body: [
-          `Condoclar is provided by ${ENTITY}, ${ADDRESS}, registered under number ${REGISTRATION} ("Condoclar", "we").`,
+          `Condoclar is a project of ${ENTITY}, a company registered in England and Wales under number ${REGISTRATION}, with its registered office at ${ADDRESS} ("Condoclar", "we").`,
           'The "customer" is the condominium or management company that subscribes to Condoclar. A "user" is anyone with an account: an administrator, a board member, staff of a management company, an owner, a renter or a vendor.',
           'If you accept these terms for a condominium or company, you confirm that you are authorised to do so.',
         ],
