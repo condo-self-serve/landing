@@ -3,7 +3,7 @@ import type { LegalCopy } from './types';
 // The privacy policy and terms, English only. Other languages link here.
 //
 // BEFORE PUBLISHING: replace every "[TO CONFIRM: ...]" value below (what is left:
-// backup retention, and the hosting provider and regions in the processor table). The
+// backup retention, and the region of the Google Cloud file storage). The
 // prerender step prints a warning while any are left. Have a lawyer read both
 // documents; they were drafted from what the product does, not by one.
 
@@ -37,16 +37,16 @@ const legal: LegalCopy = {
   // and utils/analytics.ts, posthog.ts, feedback.ts and googleMaps.ts in the users app.
   processors: [
     {
-      name: '[TO CONFIRM: server hosting provider]',
+      name: 'Fasthosts',
       purpose: 'Runs the Condoclar application servers',
       data: 'All data in the service',
-      location: '[TO CONFIRM: country]',
+      location: 'United Kingdom',
     },
     {
-      name: 'MongoDB (MongoDB Atlas)',
+      name: 'MongoDB (MongoDB Atlas, on Google Cloud)',
       purpose: 'Database hosting',
       data: 'All data in the service except uploaded files',
-      location: '[TO CONFIRM: region]',
+      location: 'United Kingdom (London)',
     },
     {
       name: 'Google Cloud',
@@ -67,10 +67,10 @@ const legal: LegalCopy = {
       location: 'USA',
     },
     {
-      name: 'Twilio SendGrid',
+      name: 'Brevo',
       purpose: 'Sending emails from the service',
       data: 'Recipient email address and the content of the email',
-      location: 'USA',
+      location: 'EU (France)',
     },
     {
       name: 'Anthropic',
@@ -88,13 +88,13 @@ const legal: LegalCopy = {
       name: 'Unipile',
       purpose: 'Connecting a Gmail mailbox or WhatsApp number that a customer chooses to link',
       data: 'Messages and contact details in the connected account',
-      location: '[TO CONFIRM: EU (France)]',
+      location: 'EU',
     },
     {
       name: 'Molley',
       purpose: 'Usage statistics (a Matomo installation) and the in-app feedback form',
       data: 'Pages visited, device and browser, IP address; for feedback, name, email and the feedback itself',
-      location: '[TO CONFIRM: country]',
+      location: 'United Kingdom',
     },
     {
       name: 'PostHog',
